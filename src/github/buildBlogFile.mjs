@@ -17,12 +17,14 @@ function getIstParts(now) {
 }
 
 /**
- * Builds the Markdown blog file metadata and frontmatter content.
+ * Builds Markdown blog and companion cover PNG paths and content.
  */
 export function buildBlogFile({ title, slug, tags, blogMarkdown, now = new Date() }) {
   const { date, stamp } = getIstParts(now);
   const fileName = `${stamp}-${slug}.md`;
+  const imageFileName = `${stamp}-${slug}.png`;
   const repoPath = `blogs/${fileName}`;
+  const imageRepoPath = `blogs/images/${imageFileName}`;
   const safeTitle = title.replace(/"/g, '\\"');
   const tagList = tags.map((t) => `"${t.replace(/"/g, '')}"`).join(', ');
 
@@ -33,9 +35,11 @@ export function buildBlogFile({ title, slug, tags, blogMarkdown, now = new Date(
     `tags: [${tagList}]`,
     '---',
     '',
+    `![${title}](./images/${imageFileName})`,
+    '',
     blogMarkdown,
     '',
   ].join('\n');
 
-  return { fileName, repoPath, content };
+  return { fileName, imageFileName, repoPath, imageRepoPath, content };
 }

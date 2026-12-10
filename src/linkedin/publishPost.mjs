@@ -13,17 +13,23 @@ export function formatCommentary(linkedInPost, blogUrl) {
 }
 
 /**
- * Publishes a post to LinkedIn via the versioned /rest/posts endpoint.
+ * Publishes a text or image post to LinkedIn via /rest/posts.
  */
 export async function publishPost({
-  accessToken,
-  authorUrn,
-  apiVersion,
-  linkedInPost,
-  blogUrl,
-  fetchImpl = fetch,
+  accessToken, authorUrn, apiVersion, linkedInPost, blogUrl,
+  imageUrn = '', altText = '', fetchImpl = fetch,
 }) {
-  const commentary = formatCommentary(linkedInPost, blogUrl);
+  const body = {
+    author: authorUrn,
+    commentary: formatCommentary(linkedInPost, blogUrl),
+    visibility: 'PUBLIC',
+    distribution: { feedDistribution: 'MAIN_FEED', targetEntities: [], thirdPartyDistributionChannels: [] },
+    lifecycleState: 'PUBLISHED',
+    isReshareDisabledByAuthor: false,
+  };
+  if (imageUrn) {
+    body.content = { media: { id: imageUrn, altText: altText || 'Technical visual card' } };
+  }
   const res = await fetchImpl('https://api.linkedin.com/rest/posts', {
     method: 'POST',
     headers: {
@@ -32,19 +38,11 @@ export async function publishPost({
       'X-Restli-Protocol-Version': '2.0.0',
       'Content-Type': 'application/json',
     },
-    body: JSON.stringify({
-      author: authorUrn,
-      commentary,
-      visibility: 'PUBLIC',
-      distribution: { feedDistribution: 'MAIN_FEED', targetEntities: [], thirdPartyDistributionChannels: [] },
-      lifecycleState: 'PUBLISHED',
-      isReshareDisabledByAuthor: false,
-    }),
+    body: JSON.stringify(body),
   });
   if (!res.ok) {
-    const errText = await res.text();
     const hint = res.status === 426 ? ' (Update LINKEDIN_API_VERSION to YYYYMM)' : '';
-    throw new Error(`LinkedIn post failed (${res.status})${hint}: ${errText}`);
+    throw new Error(`LinkedIn post failed (${res.status})${hint}: ${await res.text()}`);
   }
   return res.headers.get('x-restli-id') || 'published';
 }

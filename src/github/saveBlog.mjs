@@ -2,26 +2,30 @@ import { writeLocalBlog } from './writeLocalBlog.mjs';
 import { pushRemoteBlog } from './pushRemoteBlog.mjs';
 
 /**
- * Publishes the blog to a remote selected repo or writes it locally for Action push.
+ * Saves blog Markdown and optional PNG card to remote or local GitHub repo.
  */
-export async function saveBlogToGithub({ config, blogFile, title }) {
+export async function saveBlogToGithub({ config, blogFile, title, imageBuffer }) {
   if (config.targetGithubRepo) {
+    if (imageBuffer) {
+      await pushRemoteBlog({
+        repo: config.targetGithubRepo, branch: config.targetGithubBranch,
+        token: config.targetGithubToken, repoPath: blogFile.imageRepoPath,
+        content: imageBuffer, title: `${title} (cover)`,
+      });
+    }
     const url = await pushRemoteBlog({
-      repo: config.targetGithubRepo,
-      branch: config.targetGithubBranch,
-      token: config.targetGithubToken,
-      repoPath: blogFile.repoPath,
-      content: blogFile.content,
-      title,
+      repo: config.targetGithubRepo, branch: config.targetGithubBranch,
+      token: config.targetGithubToken, repoPath: blogFile.repoPath,
+      content: blogFile.content, title,
     });
     console.log(`Pushed remote blog: ${url}`);
     return url;
   }
 
-  const localPath = await writeLocalBlog({
-    repoPath: blogFile.repoPath,
-    content: blogFile.content,
-  });
+  if (imageBuffer) {
+    await writeLocalBlog({ repoPath: blogFile.imageRepoPath, content: imageBuffer });
+  }
+  const localPath = await writeLocalBlog({ repoPath: blogFile.repoPath, content: blogFile.content });
   console.log(`Wrote local blog: ${localPath}`);
   return config.currentGithubRepo
     ? `https://github.com/${config.currentGithubRepo}/blob/${config.targetGithubBranch}/${blogFile.repoPath}`
