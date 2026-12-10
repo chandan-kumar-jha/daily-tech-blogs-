@@ -1,6 +1,5 @@
 {
   "queue": [
-    "CSS Grid vs Subgrid: Layouts Frontend Devs Still Overcomplicate",
     "Debouncing vs Throttling in Real-World Search Inputs",
     "Understanding AbortController for Clean Fetch Cancellation",
     "Next.js App Router Caching Pitfalls and How to Fix Them",
@@ -16,6 +15,10 @@
     {
       "topic": "Why React Server Components Change Data Fetching Forever",
       "publishedAt": "2026-12-10T18:22:28.997Z"
+    },
+    {
+      "topic": "CSS Grid vs Subgrid: Layouts Frontend Devs Still Overcomplicate",
+      "publishedAt": "2026-12-10T18:30:42.154Z"
     }
   ]
 }
