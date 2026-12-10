@@ -22,7 +22,7 @@ export function loadConfig(env = process.env) {
   return {
     dryRun,
     geminiApiKey,
-    geminiModel: (env.GEMINI_MODEL || '').trim() || 'gemini-2.5-flash',
+    geminiModel: (env.GEMINI_MODEL || '').trim() || 'gemini-3.5-flash-lite',
     linkedInToken,
     linkedInPersonUrn: (env.LINKEDIN_PERSON_URN || '').trim(),
     linkedInApiVersion: (env.LINKEDIN_API_VERSION || '').trim() || '202610',

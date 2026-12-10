@@ -14,7 +14,7 @@ Runs via `.github/workflows/daily-publish.yml` 3 times daily in IST:
 ## How It Works
 
 1. Picks the next topic from `topics.json` (auto-refills via Gemini when empty).
-2. Generates a Markdown blog + plain-text LinkedIn post via `gemini-2.5-flash`.
+2. Generates a Markdown blog + plain-text LinkedIn post via `gemini-3.5-flash-lite`.
 3. Pushes the `.md` blog to `TARGET_GITHUB_REPO` (or commits to `blogs/` in this repo).
 4. Publishes to LinkedIn `/rest/posts` with the GitHub blog link.
 

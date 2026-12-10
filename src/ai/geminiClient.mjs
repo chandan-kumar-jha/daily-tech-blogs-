@@ -1,24 +1,25 @@
 const AI_STUDIO_URL = 'https://generativelanguage.googleapis.com/v1beta/models';
-const VERTEX_EXPRESS_URL = 'https://aiplatform.googleapis.com/v1/publishers/google/models';
-
-function resolveEndpoint(key, model) {
-  const base = key.startsWith('AQ.') ? VERTEX_EXPRESS_URL : AI_STUDIO_URL;
-  return `${base}/${encodeURIComponent(model)}:generateContent`;
-}
 
 function stripFences(raw) {
   return raw.replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/i, '').trim();
 }
 
 /**
- * Calls Gemini (AI Studio or Vertex Express) with automatic multi-key fallback.
+ * Calls Google Gemini AI Studio API with automatic multi-key fallback.
  */
-export async function generateJson({ apiKey, model, prompt, fetchImpl = fetch }) {
+export async function generateJson({
+  apiKey,
+  model,
+  prompt,
+  fetchImpl = fetch,
+  baseUrl = AI_STUDIO_URL,
+}) {
   const keys = String(apiKey).split(',').map((k) => k.trim()).filter(Boolean);
+  const endpoint = `${baseUrl}/${encodeURIComponent(model)}:generateContent`;
   let lastError = new Error('Missing Gemini API key');
 
   for (const key of keys) {
-    const res = await fetchImpl(resolveEndpoint(key, model), {
+    const res = await fetchImpl(endpoint, {
       method: 'POST',
       headers: { 'x-goog-api-key': key, 'Content-Type': 'application/json' },
       body: JSON.stringify({
