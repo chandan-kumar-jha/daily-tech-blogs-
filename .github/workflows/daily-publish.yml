@@ -1,0 +1,41 @@
+name: Daily LinkedIn & GitHub Blog Publisher
+
+on:
+  schedule:
+    # 10:00 AM, 2:00 PM, 5:00 PM IST (UTC+5:30)
+    - cron: '30 4,8,11 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Generate blog and publish
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ secrets.GEMINI_MODEL }}
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          LINKEDIN_PERSON_URN: ${{ secrets.LINKEDIN_PERSON_URN }}
+          LINKEDIN_API_VERSION: ${{ secrets.LINKEDIN_API_VERSION }}
+          TARGET_GITHUB_REPO: ${{ secrets.TARGET_GITHUB_REPO }}
+          TARGET_GITHUB_BRANCH: ${{ secrets.TARGET_GITHUB_BRANCH }}
+          TARGET_GITHUB_TOKEN: ${{ secrets.TARGET_GITHUB_TOKEN }}
+        run: node src/index.mjs
+
+      - name: Commit and push updated blogs and topics
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add blogs/ topics.json
+          git diff --staged --quiet || (git commit -m "chore(blog): automated blog & topic sync" && git push)
