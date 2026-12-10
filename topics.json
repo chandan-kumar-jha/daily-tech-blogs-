@@ -1,6 +1,5 @@
 {
   "queue": [
-    "Why React Server Components Change Data Fetching Forever",
     "CSS Grid vs Subgrid: Layouts Frontend Devs Still Overcomplicate",
     "Debouncing vs Throttling in Real-World Search Inputs",
     "Understanding AbortController for Clean Fetch Cancellation",
@@ -13,5 +12,10 @@
     "Optimistic UI Updates That Handle Network Failures Gracefully",
     "Container Queries: Responsive Components Without Media Query Hell"
   ],
-  "used": []
+  "used": [
+    {
+      "topic": "Why React Server Components Change Data Fetching Forever",
+      "publishedAt": "2026-12-10T18:22:28.997Z"
+    }
+  ]
 }
