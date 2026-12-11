@@ -5,7 +5,11 @@
 export function loadConfig(env = process.env) {
   const dryRun = env.DRY_RUN === 'true';
   const targetRepo = (env.TARGET_GITHUB_REPO || '').trim();
-  const geminiApiKey = (env.GEMINI_API_KEY || '').trim();
+  const rawKeys = [
+    env.GEMINI_API_KEY, env.GEMINI_API_KEY1, env.GEMINI_API_KEY2,
+    env.GEMINI_API_KEY3, env.GEMINI_API_KEY4,
+  ].flatMap((v) => String(v || '').split(',')).map((k) => k.trim()).filter(Boolean);
+  const geminiApiKey = [...new Set(rawKeys)].join(',');
   const linkedInToken = (env.LINKEDIN_ACCESS_TOKEN || '').trim();
   const targetToken = (env.TARGET_GITHUB_TOKEN || '').trim();
 
