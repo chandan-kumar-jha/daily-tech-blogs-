@@ -21,6 +21,8 @@ export function loadConfig(env = process.env) {
 
   return {
     dryRun,
+    forceRun: env.FORCE_RUN === 'true',
+    cooldownMinutes: Number(env.COOLDOWN_MINUTES) || 120,
     geminiApiKey,
     geminiModel: (env.GEMINI_MODEL || '').trim() || 'gemini-3.5-flash-lite',
     linkedInToken,

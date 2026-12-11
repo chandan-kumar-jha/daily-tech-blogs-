@@ -14,11 +14,17 @@ import { publishPost } from './linkedin/publishPost.mjs';
 async function run() {
   const config = loadConfig();
   const topicsPath = path.join(process.cwd(), 'topics.json');
-  const { store, topic } = await getNextTopic({
+  const next = await getNextTopic({
     topicsPath, apiKey: config.geminiApiKey, model: config.geminiModel,
+    cooldownMinutes: config.cooldownMinutes, forceRun: config.forceRun, dryRun: config.dryRun,
   });
-  console.log(`Generating blog for topic: "${topic}"`);
-  const generated = await generateBlog({ topic, apiKey: config.geminiApiKey, model: config.geminiModel });
+  if (next.skipped) {
+    console.log(`Already published ${next.minutesSinceLast}m ago (< ${config.cooldownMinutes}m cooldown). Skipping.`);
+    return;
+  }
+
+  console.log(`Generating blog for topic: "${next.topic}"`);
+  const generated = await generateBlog({ topic: next.topic, apiKey: config.geminiApiKey, model: config.geminiModel });
   const blogFile = buildBlogFile(generated);
   const pngBuffer = renderCardPng(generated);
 
@@ -39,6 +45,6 @@ async function run() {
     linkedInPost: generated.linkedInPost, blogUrl, imageUrn, altText: generated.title,
   });
   console.log(`Published to LinkedIn: ${postId}`);
-  await writeTopics(topicsPath, markTopicUsed(store, topic));
+  await writeTopics(topicsPath, markTopicUsed(next.store, next.topic));
 }
 run().catch((err) => { console.error(err.message); process.exit(1); });

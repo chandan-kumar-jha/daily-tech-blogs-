@@ -2,31 +2,35 @@ name: Daily LinkedIn & GitHub Blog Publisher
 
 on:
   schedule:
-    # 10:00 AM, 2:00 PM, 5:00 PM IST (UTC+5:30)
-    - cron: '30 4,8,11 * * *'
+    # Backup safety net (+22m off-peak): 10:22 AM, 2:22 PM, 5:22 PM IST
+    - cron: '52 4,8,11 * * *'
   workflow_dispatch:
+    inputs:
+      force_run:
+        description: 'Bypass 2-hour cooldown guard'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
+
+concurrency:
+  group: daily-blog-publish
+  cancel-in-progress: false
 
 jobs:
   publish:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Setup Node.js 22
-        uses: actions/setup-node@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: '22'
           cache: 'npm'
-
-      - name: Install dependencies
-        run: npm ci
-
+      - run: npm ci
       - name: Generate blog and publish
         env:
+          FORCE_RUN: ${{ inputs.force_run || 'false' }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ secrets.GEMINI_MODEL }}
           LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
@@ -36,7 +40,6 @@ jobs:
           TARGET_GITHUB_BRANCH: ${{ secrets.TARGET_GITHUB_BRANCH }}
           TARGET_GITHUB_TOKEN: ${{ secrets.TARGET_GITHUB_TOKEN }}
         run: node src/index.mjs
-
       - name: Commit and push updated blogs and topics
         run: |
           git config user.name "github-actions[bot]"
