@@ -1,6 +1,5 @@
 {
   "queue": [
-    "Understanding AbortController for Clean Fetch Cancellation",
     "Next.js App Router Caching Pitfalls and How to Fix Them",
     "Web Vitals Optimization: Fixing CLS and INP Without Guesswork",
     "TypeScript Discriminated Unions for Bulletproof UI State",
@@ -22,6 +21,10 @@
     {
       "topic": "Debouncing vs Throttling in Real-World Search Inputs",
       "publishedAt": "2026-12-11T07:16:13.790Z"
+    },
+    {
+      "topic": "Understanding AbortController for Clean Fetch Cancellation",
+      "publishedAt": "2026-12-11T11:30:51.772Z"
     }
   ]
 }
