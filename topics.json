@@ -1,6 +1,5 @@
 {
   "queue": [
-    "TypeScript Discriminated Unions for Bulletproof UI State",
     "How Event Delegation Makes Dynamic Lists Blazing Fast",
     "Stop Overusing useEffect: Derived State Patterns in React",
     "Building Accessible Modals Using the Native HTML Dialog Element",
@@ -31,6 +30,10 @@
     {
       "topic": "Web Vitals Optimization: Fixing CLS and INP Without Guesswork",
       "publishedAt": "2026-12-12T04:30:41.302Z"
+    },
+    {
+      "topic": "TypeScript Discriminated Unions for Bulletproof UI State",
+      "publishedAt": "2026-12-12T08:30:45.775Z"
     }
   ]
 }
