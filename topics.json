@@ -1,6 +1,5 @@
 {
   "queue": [
-    "Web Vitals Optimization: Fixing CLS and INP Without Guesswork",
     "TypeScript Discriminated Unions for Bulletproof UI State",
     "How Event Delegation Makes Dynamic Lists Blazing Fast",
     "Stop Overusing useEffect: Derived State Patterns in React",
@@ -28,6 +27,10 @@
     {
       "topic": "Next.js App Router Caching Pitfalls and How to Fix Them",
       "publishedAt": "2026-12-12T01:57:21.497Z"
+    },
+    {
+      "topic": "Web Vitals Optimization: Fixing CLS and INP Without Guesswork",
+      "publishedAt": "2026-12-12T04:30:41.302Z"
     }
   ]
 }
