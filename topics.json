@@ -1,6 +1,5 @@
 {
   "queue": [
-    "How Event Delegation Makes Dynamic Lists Blazing Fast",
     "Stop Overusing useEffect: Derived State Patterns in React",
     "Building Accessible Modals Using the Native HTML Dialog Element",
     "Optimistic UI Updates That Handle Network Failures Gracefully",
@@ -34,6 +33,10 @@
     {
       "topic": "TypeScript Discriminated Unions for Bulletproof UI State",
       "publishedAt": "2026-12-12T08:30:45.775Z"
+    },
+    {
+      "topic": "How Event Delegation Makes Dynamic Lists Blazing Fast",
+      "publishedAt": "2026-12-12T11:30:38.146Z"
     }
   ]
 }
