@@ -1,7 +1,5 @@
 {
-  "queue": [
-    "Container Queries: Responsive Components Without Media Query Hell"
-  ],
+  "queue": [],
   "used": [
     {
       "topic": "Why React Server Components Change Data Fetching Forever",
@@ -46,6 +44,10 @@
     {
       "topic": "Optimistic UI Updates That Handle Network Failures Gracefully",
       "publishedAt": "2026-12-13T08:30:36.380Z"
+    },
+    {
+      "topic": "Container Queries: Responsive Components Without Media Query Hell",
+      "publishedAt": "2026-12-13T11:30:42.127Z"
     }
   ]
 }
