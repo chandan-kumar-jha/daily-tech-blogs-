@@ -1,6 +1,5 @@
 {
   "queue": [
-    "Optimistic UI Updates That Handle Network Failures Gracefully",
     "Container Queries: Responsive Components Without Media Query Hell"
   ],
   "used": [
@@ -43,6 +42,10 @@
     {
       "topic": "Building Accessible Modals Using the Native HTML Dialog Element",
       "publishedAt": "2026-12-13T04:30:44.300Z"
+    },
+    {
+      "topic": "Optimistic UI Updates That Handle Network Failures Gracefully",
+      "publishedAt": "2026-12-13T08:30:36.380Z"
     }
   ]
 }
