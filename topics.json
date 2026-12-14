@@ -1,6 +1,5 @@
 {
   "queue": [
-    "Advanced TypeScript Template Literal Types for Type-Safe API Routes",
     "Optimizing Next.js Image Loading and Font Performance for Perfect LCP",
     "State Machines in React: Replacing Complex Boolean Flags with XState",
     "Deep Dive into React Memoization: When useMemo and useCallback Actually Matter",
@@ -68,6 +67,10 @@
     {
       "topic": "Building Real-Time Dashboards with Server-Sent Events (SSE) and React",
       "publishedAt": "2026-12-14T08:30:45.193Z"
+    },
+    {
+      "topic": "Advanced TypeScript Template Literal Types for Type-Safe API Routes",
+      "publishedAt": "2026-12-14T11:30:57.593Z"
     }
   ]
 }
