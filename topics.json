@@ -1,6 +1,5 @@
 {
   "queue": [
-    "Building Real-Time Dashboards with Server-Sent Events (SSE) and React",
     "Advanced TypeScript Template Literal Types for Type-Safe API Routes",
     "Optimizing Next.js Image Loading and Font Performance for Perfect LCP",
     "State Machines in React: Replacing Complex Boolean Flags with XState",
@@ -65,6 +64,10 @@
     {
       "topic": "Tailwind CSS v4: Leveraging CSS-First Configuration and Native Cascade Layers",
       "publishedAt": "2026-12-14T04:30:42.991Z"
+    },
+    {
+      "topic": "Building Real-Time Dashboards with Server-Sent Events (SSE) and React",
+      "publishedAt": "2026-12-14T08:30:45.193Z"
     }
   ]
 }
