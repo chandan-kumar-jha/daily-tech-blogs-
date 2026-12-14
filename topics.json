@@ -1,6 +1,5 @@
 {
   "queue": [
-    "Tailwind CSS v4: Leveraging CSS-First Configuration and Native Cascade Layers",
     "Building Real-Time Dashboards with Server-Sent Events (SSE) and React",
     "Advanced TypeScript Template Literal Types for Type-Safe API Routes",
     "Optimizing Next.js Image Loading and Font Performance for Perfect LCP",
@@ -62,6 +61,10 @@
     {
       "topic": "Mastering React 19 Actions: Eliminating Boilerplate in Form Submissions",
       "publishedAt": "2026-12-13T19:35:22.169Z"
+    },
+    {
+      "topic": "Tailwind CSS v4: Leveraging CSS-First Configuration and Native Cascade Layers",
+      "publishedAt": "2026-12-14T04:30:42.991Z"
     }
   ]
 }
