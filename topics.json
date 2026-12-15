@@ -1,6 +1,5 @@
 {
   "queue": [
-    "Building Resilient API Clients with Axios Interceptors and Zod Runtime Validation",
     "Micro-Frontends with Module Federation: Sharing State Across Next.js Apps",
     "CSS View Transitions API: Crafting Seamless Page Navigation Animations"
   ],
@@ -80,6 +79,10 @@
     {
       "topic": "Deep Dive into React Memoization: When useMemo and useCallback Actually Matter",
       "publishedAt": "2026-12-15T08:30:45.051Z"
+    },
+    {
+      "topic": "Building Resilient API Clients with Axios Interceptors and Zod Runtime Validation",
+      "publishedAt": "2026-12-15T11:30:47.547Z"
     }
   ]
 }
