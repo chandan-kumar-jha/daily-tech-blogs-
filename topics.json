@@ -1,6 +1,5 @@
 {
   "queue": [
-    "State Machines in React: Replacing Complex Boolean Flags with XState",
     "Deep Dive into React Memoization: When useMemo and useCallback Actually Matter",
     "Building Resilient API Clients with Axios Interceptors and Zod Runtime Validation",
     "Micro-Frontends with Module Federation: Sharing State Across Next.js Apps",
@@ -74,6 +73,10 @@
     {
       "topic": "Optimizing Next.js Image Loading and Font Performance for Perfect LCP",
       "publishedAt": "2026-12-14T21:44:56.871Z"
+    },
+    {
+      "topic": "State Machines in React: Replacing Complex Boolean Flags with XState",
+      "publishedAt": "2026-12-15T04:31:11.457Z"
     }
   ]
 }
