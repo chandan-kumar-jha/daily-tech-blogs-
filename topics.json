@@ -1,6 +1,5 @@
 {
   "queue": [
-    "Deep Dive into React Memoization: When useMemo and useCallback Actually Matter",
     "Building Resilient API Clients with Axios Interceptors and Zod Runtime Validation",
     "Micro-Frontends with Module Federation: Sharing State Across Next.js Apps",
     "CSS View Transitions API: Crafting Seamless Page Navigation Animations"
@@ -77,6 +76,10 @@
     {
       "topic": "State Machines in React: Replacing Complex Boolean Flags with XState",
       "publishedAt": "2026-12-15T04:31:11.457Z"
+    },
+    {
+      "topic": "Deep Dive into React Memoization: When useMemo and useCallback Actually Matter",
+      "publishedAt": "2026-12-15T08:30:45.051Z"
     }
   ]
 }
