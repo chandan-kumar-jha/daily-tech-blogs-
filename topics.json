@@ -1,6 +1,5 @@
 {
   "queue": [
-    "Micro-Frontends with Module Federation: Sharing State Across Next.js Apps",
     "CSS View Transitions API: Crafting Seamless Page Navigation Animations"
   ],
   "used": [
@@ -83,6 +82,10 @@
     {
       "topic": "Building Resilient API Clients with Axios Interceptors and Zod Runtime Validation",
       "publishedAt": "2026-12-15T11:30:47.547Z"
+    },
+    {
+      "topic": "Micro-Frontends with Module Federation: Sharing State Across Next.js Apps",
+      "publishedAt": "2026-12-16T00:48:33.062Z"
     }
   ]
 }
