@@ -1,6 +1,5 @@
 {
   "queue": [
-    "Demystifying React Concurrent Mode: How useDeferredValue and useTransition Prevent UI Freezes",
     "Building Offline-First Web Applications with IndexedDB, Service Workers, and Sync Queue",
     "Advanced CSS Custom Properties: Theming, Dynamic Math, and Houdini Paint Worklets",
     "Zero-Runtime CSS-in-JS: Benchmarking Vanilla Extract, Panda CSS, and Tailwind",
@@ -102,6 +101,10 @@
     {
       "topic": "Building Type-Safe Full-Stack Forms with React Hook Form, Zod, and Server Actions",
       "publishedAt": "2026-12-16T08:30:51.444Z"
+    },
+    {
+      "topic": "Demystifying React Concurrent Mode: How useDeferredValue and useTransition Prevent UI Freezes",
+      "publishedAt": "2026-12-16T11:30:46.232Z"
     }
   ]
 }
