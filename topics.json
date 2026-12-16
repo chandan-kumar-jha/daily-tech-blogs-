@@ -1,6 +1,5 @@
 {
   "queue": [
-    "Building Offline-First Web Applications with IndexedDB, Service Workers, and Sync Queue",
     "Advanced CSS Custom Properties: Theming, Dynamic Math, and Houdini Paint Worklets",
     "Zero-Runtime CSS-in-JS: Benchmarking Vanilla Extract, Panda CSS, and Tailwind",
     "Securing Next.js Applications: Implementing Robust CSRF Protection and Secure Middleware Authentication",
@@ -105,6 +104,10 @@
     {
       "topic": "Demystifying React Concurrent Mode: How useDeferredValue and useTransition Prevent UI Freezes",
       "publishedAt": "2026-12-16T11:30:46.232Z"
+    },
+    {
+      "topic": "Building Offline-First Web Applications with IndexedDB, Service Workers, and Sync Queue",
+      "publishedAt": "2026-12-16T15:41:52.123Z"
     }
   ]
 }
