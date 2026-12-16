@@ -1,7 +1,5 @@
 {
-  "queue": [
-    "CSS View Transitions API: Crafting Seamless Page Navigation Animations"
-  ],
+  "queue": [],
   "used": [
     {
       "topic": "Why React Server Components Change Data Fetching Forever",
@@ -86,6 +84,10 @@
     {
       "topic": "Micro-Frontends with Module Federation: Sharing State Across Next.js Apps",
       "publishedAt": "2026-12-16T00:48:33.062Z"
+    },
+    {
+      "topic": "CSS View Transitions API: Crafting Seamless Page Navigation Animations",
+      "publishedAt": "2026-12-16T04:30:51.919Z"
     }
   ]
 }
