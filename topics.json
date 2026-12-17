@@ -1,6 +1,5 @@
 {
   "queue": [
-    "Securing Next.js Applications: Implementing Robust CSRF Protection and Secure Middleware Authentication",
     "Optimizing Heavy Client-Side Data Grids: Virtualization Strategies for Millions of Rows in React",
     "Building Custom React Hooks for WebSockets with Automatic Reconnection and Heartbeat Monitoring",
     "Mastering CSS Masking and Clip-Path for High-Performance Advanced UI Animations",
@@ -114,6 +113,10 @@
     {
       "topic": "Zero-Runtime CSS-in-JS: Benchmarking Vanilla Extract, Panda CSS, and Tailwind",
       "publishedAt": "2026-12-17T08:30:52.683Z"
+    },
+    {
+      "topic": "Securing Next.js Applications: Implementing Robust CSRF Protection and Secure Middleware Authentication",
+      "publishedAt": "2026-12-17T11:17:57.291Z"
     }
   ]
 }
