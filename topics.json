@@ -1,6 +1,5 @@
 {
   "queue": [
-    "Zero-Runtime CSS-in-JS: Benchmarking Vanilla Extract, Panda CSS, and Tailwind",
     "Securing Next.js Applications: Implementing Robust CSRF Protection and Secure Middleware Authentication",
     "Optimizing Heavy Client-Side Data Grids: Virtualization Strategies for Millions of Rows in React",
     "Building Custom React Hooks for WebSockets with Automatic Reconnection and Heartbeat Monitoring",
@@ -111,6 +110,10 @@
     {
       "topic": "Advanced CSS Custom Properties: Theming, Dynamic Math, and Houdini Paint Worklets",
       "publishedAt": "2026-12-17T04:30:49.205Z"
+    },
+    {
+      "topic": "Zero-Runtime CSS-in-JS: Benchmarking Vanilla Extract, Panda CSS, and Tailwind",
+      "publishedAt": "2026-12-17T08:30:52.683Z"
     }
   ]
 }
