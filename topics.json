@@ -1,6 +1,5 @@
 {
   "queue": [
-    "Mastering CSS Masking and Clip-Path for High-Performance Advanced UI Animations",
     "Type-Safe API Contracts: End-to-End Type Safetying with tRPC and Next.js App Router"
   ],
   "used": [
@@ -123,6 +122,10 @@
     {
       "topic": "Building Custom React Hooks for WebSockets with Automatic Reconnection and Heartbeat Monitoring",
       "publishedAt": "2026-12-18T04:30:59.983Z"
+    },
+    {
+      "topic": "Mastering CSS Masking and Clip-Path for High-Performance Advanced UI Animations",
+      "publishedAt": "2026-12-18T08:30:45.239Z"
     }
   ]
 }
