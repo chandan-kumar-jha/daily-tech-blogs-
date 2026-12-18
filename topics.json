@@ -1,7 +1,5 @@
 {
-  "queue": [
-    "Type-Safe API Contracts: End-to-End Type Safetying with tRPC and Next.js App Router"
-  ],
+  "queue": [],
   "used": [
     {
       "topic": "Why React Server Components Change Data Fetching Forever",
@@ -126,6 +124,10 @@
     {
       "topic": "Mastering CSS Masking and Clip-Path for High-Performance Advanced UI Animations",
       "publishedAt": "2026-12-18T08:30:45.239Z"
+    },
+    {
+      "topic": "Type-Safe API Contracts: End-to-End Type Safetying with tRPC and Next.js App Router",
+      "publishedAt": "2026-12-18T10:51:28.305Z"
     }
   ]
 }
