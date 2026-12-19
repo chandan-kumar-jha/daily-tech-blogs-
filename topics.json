@@ -1,6 +1,5 @@
 {
   "queue": [
-    "Type-Safe Local Storage Synchronization Across Browser Tabs Using BroadcastChannel and Zod",
     "Advanced React Server Components: Streaming Large Datasets with Suspense Boundaries",
     "Implementing Fine-Grained Reactive State in Vanilla JavaScript Without Framework Overhead",
     "CSS Grid Subgrid: Solving Complex Alignment Challenges in Nested Card Layouts",
@@ -142,6 +141,10 @@
     {
       "topic": "Building Resilient Infinite Scroll in React with Intersection Observer and Virtual Lists",
       "publishedAt": "2026-12-19T04:30:48.023Z"
+    },
+    {
+      "topic": "Type-Safe Local Storage Synchronization Across Browser Tabs Using BroadcastChannel and Zod",
+      "publishedAt": "2026-12-19T08:31:00.731Z"
     }
   ]
 }
