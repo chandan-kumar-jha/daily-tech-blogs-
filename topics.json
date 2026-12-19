@@ -1,6 +1,5 @@
 {
   "queue": [
-    "Implementing Fine-Grained Reactive State in Vanilla JavaScript Without Framework Overhead",
     "CSS Grid Subgrid: Solving Complex Alignment Challenges in Nested Card Layouts",
     "Building a Custom GraphQL Client from Scratch with Deduplication and Cache Normalization",
     "Migrating Legacy Redux Logic to Modern Zustand Stores Without Downtime",
@@ -148,6 +147,10 @@
     {
       "topic": "Advanced React Server Components: Streaming Large Datasets with Suspense Boundaries",
       "publishedAt": "2026-12-19T11:30:49.702Z"
+    },
+    {
+      "topic": "Implementing Fine-Grained Reactive State in Vanilla JavaScript Without Framework Overhead",
+      "publishedAt": "2026-12-19T16:05:02.703Z"
     }
   ]
 }
