@@ -1,5 +1,15 @@
 {
-  "queue": [],
+  "queue": [
+    "Type-Safe Local Storage Synchronization Across Browser Tabs Using BroadcastChannel and Zod",
+    "Advanced React Server Components: Streaming Large Datasets with Suspense Boundaries",
+    "Implementing Fine-Grained Reactive State in Vanilla JavaScript Without Framework Overhead",
+    "CSS Grid Subgrid: Solving Complex Alignment Challenges in Nested Card Layouts",
+    "Building a Custom GraphQL Client from Scratch with Deduplication and Cache Normalization",
+    "Migrating Legacy Redux Logic to Modern Zustand Stores Without Downtime",
+    "Optimizing Core Web Vitals in Next.js by Deferring Third-Party Script Execution",
+    "Building Accessible Multi-Step Forms in React with Keyboard Navigation and Focus Trapping",
+    "Leveraging TypeScript Conditional Types for Zero-Boilerplate API Response Mapping"
+  ],
   "used": [
     {
       "topic": "Why React Server Components Change Data Fetching Forever",
@@ -128,6 +138,10 @@
     {
       "topic": "Type-Safe API Contracts: End-to-End Type Safetying with tRPC and Next.js App Router",
       "publishedAt": "2026-12-18T10:51:28.305Z"
+    },
+    {
+      "topic": "Building Resilient Infinite Scroll in React with Intersection Observer and Virtual Lists",
+      "publishedAt": "2026-12-19T04:30:48.023Z"
     }
   ]
 }
