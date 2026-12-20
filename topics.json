@@ -1,6 +1,5 @@
 {
   "queue": [
-    "Optimizing Core Web Vitals in Next.js by Deferring Third-Party Script Execution",
     "Building Accessible Multi-Step Forms in React with Keyboard Navigation and Focus Trapping",
     "Leveraging TypeScript Conditional Types for Zero-Boilerplate API Response Mapping"
   ],
@@ -160,6 +159,10 @@
     {
       "topic": "Migrating Legacy Redux Logic to Modern Zustand Stores Without Downtime",
       "publishedAt": "2026-12-20T11:30:44.162Z"
+    },
+    {
+      "topic": "Optimizing Core Web Vitals in Next.js by Deferring Third-Party Script Execution",
+      "publishedAt": "2026-12-20T16:21:57.520Z"
     }
   ]
 }
