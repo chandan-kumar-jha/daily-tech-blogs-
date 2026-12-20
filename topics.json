@@ -1,6 +1,5 @@
 {
   "queue": [
-    "Building a Custom GraphQL Client from Scratch with Deduplication and Cache Normalization",
     "Migrating Legacy Redux Logic to Modern Zustand Stores Without Downtime",
     "Optimizing Core Web Vitals in Next.js by Deferring Third-Party Script Execution",
     "Building Accessible Multi-Step Forms in React with Keyboard Navigation and Focus Trapping",
@@ -154,6 +153,10 @@
     {
       "topic": "CSS Grid Subgrid: Solving Complex Alignment Challenges in Nested Card Layouts",
       "publishedAt": "2026-12-20T04:30:48.572Z"
+    },
+    {
+      "topic": "Building a Custom GraphQL Client from Scratch with Deduplication and Cache Normalization",
+      "publishedAt": "2026-12-20T08:30:56.261Z"
     }
   ]
 }
