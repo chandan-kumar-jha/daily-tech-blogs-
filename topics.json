@@ -1,7 +1,5 @@
 {
-  "queue": [
-    "Leveraging TypeScript Conditional Types for Zero-Boilerplate API Response Mapping"
-  ],
+  "queue": [],
   "used": [
     {
       "topic": "Why React Server Components Change Data Fetching Forever",
@@ -166,6 +164,10 @@
     {
       "topic": "Building Accessible Multi-Step Forms in React with Keyboard Navigation and Focus Trapping",
       "publishedAt": "2026-12-21T04:30:46.215Z"
+    },
+    {
+      "topic": "Leveraging TypeScript Conditional Types for Zero-Boilerplate API Response Mapping",
+      "publishedAt": "2026-12-21T08:30:50.160Z"
     }
   ]
 }
