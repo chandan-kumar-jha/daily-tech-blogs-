@@ -1,6 +1,5 @@
 {
   "queue": [
-    "Mastering CSS Container Queries and Container Style Queries for Modular Component Design",
     "Implementing End-to-End Type Safety in Next.js Server Actions with Zod and Discriminated Unions",
     "Deep Dive into React 19 useOptimistic and useFormStatus for Seamless User Interactions",
     "Optimizing JavaScript Bundle Sizes: Actionable Strategies for Tree Shaking and Dynamic Imports",
@@ -182,6 +181,10 @@
     {
       "topic": "Building Resilient Optimistic UI Updates in React with TanStack Query and Rollback Strategies",
       "publishedAt": "2026-12-21T11:30:54.510Z"
+    },
+    {
+      "topic": "Mastering CSS Container Queries and Container Style Queries for Modular Component Design",
+      "publishedAt": "2026-12-22T04:30:46.136Z"
     }
   ]
 }
