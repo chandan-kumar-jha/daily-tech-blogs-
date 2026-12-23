@@ -1,6 +1,5 @@
 {
   "queue": [
-    "Leveraging TypeScript Mapped Types and Decorators for Clean Validation Pipelines in Full-Stack Apps",
     "High-Performance Canvas Rendering in React for Complex Data Visualization Dashboards",
     "Architecting Multi-Tenant SaaS Applications with Next.js Middleware and Dynamic Routing",
     "Advanced CSS Subgrid and Scroll-Driven Animations for Immersive Web Experiences"
@@ -197,6 +196,10 @@
     {
       "topic": "Building Accessible Custom Comboboxes in React with ARIA Authoring Practices Guide",
       "publishedAt": "2026-12-23T08:31:13.593Z"
+    },
+    {
+      "topic": "Leveraging TypeScript Mapped Types and Decorators for Clean Validation Pipelines in Full-Stack Apps",
+      "publishedAt": "2026-12-23T11:30:58.436Z"
     }
   ]
 }
