@@ -1,6 +1,5 @@
 {
   "queue": [
-    "Building Accessible Custom Comboboxes in React with ARIA Authoring Practices Guide",
     "Leveraging TypeScript Mapped Types and Decorators for Clean Validation Pipelines in Full-Stack Apps",
     "High-Performance Canvas Rendering in React for Complex Data Visualization Dashboards",
     "Architecting Multi-Tenant SaaS Applications with Next.js Middleware and Dynamic Routing",
@@ -194,6 +193,10 @@
     {
       "topic": "Optimizing JavaScript Bundle Sizes: Actionable Strategies for Tree Shaking and Dynamic Imports",
       "publishedAt": "2026-12-23T04:30:45.048Z"
+    },
+    {
+      "topic": "Building Accessible Custom Comboboxes in React with ARIA Authoring Practices Guide",
+      "publishedAt": "2026-12-23T08:31:13.593Z"
     }
   ]
 }
