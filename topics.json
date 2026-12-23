@@ -1,6 +1,5 @@
 {
   "queue": [
-    "Optimizing JavaScript Bundle Sizes: Actionable Strategies for Tree Shaking and Dynamic Imports",
     "Building Accessible Custom Comboboxes in React with ARIA Authoring Practices Guide",
     "Leveraging TypeScript Mapped Types and Decorators for Clean Validation Pipelines in Full-Stack Apps",
     "High-Performance Canvas Rendering in React for Complex Data Visualization Dashboards",
@@ -191,6 +190,10 @@
     {
       "topic": "Deep Dive into React 19 useOptimistic and useFormStatus for Seamless User Interactions",
       "publishedAt": "2026-12-22T11:31:02.027Z"
+    },
+    {
+      "topic": "Optimizing JavaScript Bundle Sizes: Actionable Strategies for Tree Shaking and Dynamic Imports",
+      "publishedAt": "2026-12-23T04:30:45.048Z"
     }
   ]
 }
