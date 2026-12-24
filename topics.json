@@ -1,6 +1,5 @@
 {
   "queue": [
-    "High-Performance Canvas Rendering in React for Complex Data Visualization Dashboards",
     "Architecting Multi-Tenant SaaS Applications with Next.js Middleware and Dynamic Routing",
     "Advanced CSS Subgrid and Scroll-Driven Animations for Immersive Web Experiences"
   ],
@@ -200,6 +199,10 @@
     {
       "topic": "Leveraging TypeScript Mapped Types and Decorators for Clean Validation Pipelines in Full-Stack Apps",
       "publishedAt": "2026-12-23T11:30:58.436Z"
+    },
+    {
+      "topic": "High-Performance Canvas Rendering in React for Complex Data Visualization Dashboards",
+      "publishedAt": "2026-12-24T04:30:48.144Z"
     }
   ]
 }
