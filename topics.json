@@ -1,6 +1,5 @@
 {
   "queue": [
-    "Architecting Multi-Tenant SaaS Applications with Next.js Middleware and Dynamic Routing",
     "Advanced CSS Subgrid and Scroll-Driven Animations for Immersive Web Experiences"
   ],
   "used": [
@@ -203,6 +202,10 @@
     {
       "topic": "High-Performance Canvas Rendering in React for Complex Data Visualization Dashboards",
       "publishedAt": "2026-12-24T04:30:48.144Z"
+    },
+    {
+      "topic": "Architecting Multi-Tenant SaaS Applications with Next.js Middleware and Dynamic Routing",
+      "publishedAt": "2026-12-24T08:30:49.604Z"
     }
   ]
 }
