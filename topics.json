@@ -1,6 +1,5 @@
 {
   "queue": [
-    "Implementing Real-Time Collaborative Editing with WebRTC and CRDTs in Full-Stack TypeScript",
     "Mastering React Server Components Cache Tagging and Incremental Static Regeneration Strategies",
     "Advanced Tailwind CSS v4: Leveraging CSS-First Configuration and Dynamic Theme Variants",
     "Building Resilient Event-Driven Architectures in Full-Stack Apps with Server-Sent Events and Redis",
@@ -222,6 +221,10 @@
     {
       "topic": "Building Micro-Frontends with Module Federation in Next.js and React 19",
       "publishedAt": "2026-12-25T04:31:03.360Z"
+    },
+    {
+      "topic": "Implementing Real-Time Collaborative Editing with WebRTC and CRDTs in Full-Stack TypeScript",
+      "publishedAt": "2026-12-25T08:30:46.389Z"
     }
   ]
 }
