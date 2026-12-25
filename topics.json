@@ -1,5 +1,15 @@
 {
-  "queue": [],
+  "queue": [
+    "Implementing Real-Time Collaborative Editing with WebRTC and CRDTs in Full-Stack TypeScript",
+    "Mastering React Server Components Cache Tagging and Incremental Static Regeneration Strategies",
+    "Advanced Tailwind CSS v4: Leveraging CSS-First Configuration and Dynamic Theme Variants",
+    "Building Resilient Event-Driven Architectures in Full-Stack Apps with Server-Sent Events and Redis",
+    "Optimizing Core Web Vitals for E-Commerce: Font Loading Strategies and Resource Hints",
+    "Type-Safe Database Migrations and Schema Management with Drizzle ORM and PostgreSQL",
+    "Implementing Robust Client-Side Rate Limiting and Debouncing in High-Frequency React Applications",
+    "Building Cross-Platform Web Extensions with Plasmo, React, and TypeScript",
+    "Debugging Memory Leaks in Large Single-Page Applications Using Chrome DevTools and Heap Snapshots"
+  ],
   "used": [
     {
       "topic": "Why React Server Components Change Data Fetching Forever",
@@ -208,6 +218,10 @@
     {
       "topic": "Advanced CSS Subgrid and Scroll-Driven Animations for Immersive Web Experiences",
       "publishedAt": "2026-12-24T11:30:53.244Z"
+    },
+    {
+      "topic": "Building Micro-Frontends with Module Federation in Next.js and React 19",
+      "publishedAt": "2026-12-25T04:31:03.360Z"
     }
   ]
 }
