@@ -1,6 +1,5 @@
 {
   "queue": [
-    "Mastering React Server Components Cache Tagging and Incremental Static Regeneration Strategies",
     "Advanced Tailwind CSS v4: Leveraging CSS-First Configuration and Dynamic Theme Variants",
     "Building Resilient Event-Driven Architectures in Full-Stack Apps with Server-Sent Events and Redis",
     "Optimizing Core Web Vitals for E-Commerce: Font Loading Strategies and Resource Hints",
@@ -225,6 +224,10 @@
     {
       "topic": "Implementing Real-Time Collaborative Editing with WebRTC and CRDTs in Full-Stack TypeScript",
       "publishedAt": "2026-12-25T08:30:46.389Z"
+    },
+    {
+      "topic": "Mastering React Server Components Cache Tagging and Incremental Static Regeneration Strategies",
+      "publishedAt": "2026-12-25T11:30:43.912Z"
     }
   ]
 }
