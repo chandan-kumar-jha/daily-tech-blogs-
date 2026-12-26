@@ -1,6 +1,5 @@
 {
   "queue": [
-    "Implementing Robust Client-Side Rate Limiting and Debouncing in High-Frequency React Applications",
     "Building Cross-Platform Web Extensions with Plasmo, React, and TypeScript",
     "Debugging Memory Leaks in Large Single-Page Applications Using Chrome DevTools and Heap Snapshots"
   ],
@@ -240,6 +239,10 @@
     {
       "topic": "Type-Safe Database Migrations and Schema Management with Drizzle ORM and PostgreSQL",
       "publishedAt": "2026-12-26T11:19:47.488Z"
+    },
+    {
+      "topic": "Implementing Robust Client-Side Rate Limiting and Debouncing in High-Frequency React Applications",
+      "publishedAt": "2026-12-26T16:59:47.678Z"
     }
   ]
 }
