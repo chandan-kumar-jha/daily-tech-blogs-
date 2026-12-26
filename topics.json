@@ -1,6 +1,5 @@
 {
   "queue": [
-    "Building Resilient Event-Driven Architectures in Full-Stack Apps with Server-Sent Events and Redis",
     "Optimizing Core Web Vitals for E-Commerce: Font Loading Strategies and Resource Hints",
     "Type-Safe Database Migrations and Schema Management with Drizzle ORM and PostgreSQL",
     "Implementing Robust Client-Side Rate Limiting and Debouncing in High-Frequency React Applications",
@@ -231,6 +230,10 @@
     {
       "topic": "Advanced Tailwind CSS v4: Leveraging CSS-First Configuration and Dynamic Theme Variants",
       "publishedAt": "2026-12-25T18:03:39.763Z"
+    },
+    {
+      "topic": "Building Resilient Event-Driven Architectures in Full-Stack Apps with Server-Sent Events and Redis",
+      "publishedAt": "2026-12-26T04:30:44.855Z"
     }
   ]
 }
