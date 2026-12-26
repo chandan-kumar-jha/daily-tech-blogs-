@@ -1,6 +1,5 @@
 {
   "queue": [
-    "Type-Safe Database Migrations and Schema Management with Drizzle ORM and PostgreSQL",
     "Implementing Robust Client-Side Rate Limiting and Debouncing in High-Frequency React Applications",
     "Building Cross-Platform Web Extensions with Plasmo, React, and TypeScript",
     "Debugging Memory Leaks in Large Single-Page Applications Using Chrome DevTools and Heap Snapshots"
@@ -237,6 +236,10 @@
     {
       "topic": "Optimizing Core Web Vitals for E-Commerce: Font Loading Strategies and Resource Hints",
       "publishedAt": "2026-12-26T08:30:46.572Z"
+    },
+    {
+      "topic": "Type-Safe Database Migrations and Schema Management with Drizzle ORM and PostgreSQL",
+      "publishedAt": "2026-12-26T11:19:47.488Z"
     }
   ]
 }
