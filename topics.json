@@ -1,7 +1,5 @@
 {
-  "queue": [
-    "Debugging Memory Leaks in Large Single-Page Applications Using Chrome DevTools and Heap Snapshots"
-  ],
+  "queue": [],
   "used": [
     {
       "topic": "Why React Server Components Change Data Fetching Forever",
@@ -246,6 +244,10 @@
     {
       "topic": "Building Cross-Platform Web Extensions with Plasmo, React, and TypeScript",
       "publishedAt": "2026-12-27T04:31:09.428Z"
+    },
+    {
+      "topic": "Debugging Memory Leaks in Large Single-Page Applications Using Chrome DevTools and Heap Snapshots",
+      "publishedAt": "2026-12-27T08:30:41.684Z"
     }
   ]
 }
