@@ -1,5 +1,15 @@
 {
-  "queue": [],
+  "queue": [
+    "Mastering CSS Houdini: Creating Custom Paint Worklets for High-Performance UI Effects",
+    "Implementing Offline-First Architectures in Next.js Using IndexedDB and Background Sync",
+    "Optimizing React Re-Renders with the React Compiler: What Changes and What Stays the Same",
+    "Building Resilient Real-Time Feeds with WebSockets and Automatic Reconnection Backoff in TypeScript",
+    "Advanced State Management Patterns in React Server Components Without Prop Drilling",
+    "Building Accessible Date Pickers in React with Internationalization and Keyboard Navigation",
+    "Leveraging Web Workers and Comlink for Heavy Data Processing in Full-Stack Web Apps",
+    "Implementing Zero-Runtime CSS-in-JS: Benchmarking Performance Across Modern Frameworks",
+    "Designing Resilient API Fallback Strategies Using Circuit Breaker Patterns in Next.js API Routes"
+  ],
   "used": [
     {
       "topic": "Why React Server Components Change Data Fetching Forever",
@@ -248,6 +258,10 @@
     {
       "topic": "Debugging Memory Leaks in Large Single-Page Applications Using Chrome DevTools and Heap Snapshots",
       "publishedAt": "2026-12-27T08:30:41.684Z"
+    },
+    {
+      "topic": "Building Type-Safe REST API Clients with OpenAPI Code Generation and TypeScript",
+      "publishedAt": "2026-12-27T11:28:54.020Z"
     }
   ]
 }
