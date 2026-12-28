@@ -1,6 +1,5 @@
 {
   "queue": [
-    "Implementing Offline-First Architectures in Next.js Using IndexedDB and Background Sync",
     "Optimizing React Re-Renders with the React Compiler: What Changes and What Stays the Same",
     "Building Resilient Real-Time Feeds with WebSockets and Automatic Reconnection Backoff in TypeScript",
     "Advanced State Management Patterns in React Server Components Without Prop Drilling",
@@ -265,6 +264,10 @@
     {
       "topic": "Mastering CSS Houdini: Creating Custom Paint Worklets for High-Performance UI Effects",
       "publishedAt": "2026-12-27T17:32:04.104Z"
+    },
+    {
+      "topic": "Implementing Offline-First Architectures in Next.js Using IndexedDB and Background Sync",
+      "publishedAt": "2026-12-28T04:31:03.799Z"
     }
   ]
 }
