@@ -1,6 +1,5 @@
 {
   "queue": [
-    "Advanced State Management Patterns in React Server Components Without Prop Drilling",
     "Building Accessible Date Pickers in React with Internationalization and Keyboard Navigation",
     "Leveraging Web Workers and Comlink for Heavy Data Processing in Full-Stack Web Apps",
     "Implementing Zero-Runtime CSS-in-JS: Benchmarking Performance Across Modern Frameworks",
@@ -274,6 +273,10 @@
     {
       "topic": "Building Resilient Real-Time Feeds with WebSockets and Automatic Reconnection Backoff in TypeScript",
       "publishedAt": "2026-12-28T11:30:44.148Z"
+    },
+    {
+      "topic": "Advanced State Management Patterns in React Server Components Without Prop Drilling",
+      "publishedAt": "2026-12-28T13:44:33.001Z"
     }
   ]
 }
