@@ -1,6 +1,5 @@
 {
   "queue": [
-    "Implementing Zero-Runtime CSS-in-JS: Benchmarking Performance Across Modern Frameworks",
     "Designing Resilient API Fallback Strategies Using Circuit Breaker Patterns in Next.js API Routes"
   ],
   "used": [
@@ -283,6 +282,10 @@
     {
       "topic": "Leveraging Web Workers and Comlink for Heavy Data Processing in Full-Stack Web Apps",
       "publishedAt": "2026-12-29T08:30:49.609Z"
+    },
+    {
+      "topic": "Implementing Zero-Runtime CSS-in-JS: Benchmarking Performance Across Modern Frameworks",
+      "publishedAt": "2026-12-29T11:31:18.744Z"
     }
   ]
 }
