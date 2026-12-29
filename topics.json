@@ -1,6 +1,5 @@
 {
   "queue": [
-    "Building Accessible Date Pickers in React with Internationalization and Keyboard Navigation",
     "Leveraging Web Workers and Comlink for Heavy Data Processing in Full-Stack Web Apps",
     "Implementing Zero-Runtime CSS-in-JS: Benchmarking Performance Across Modern Frameworks",
     "Designing Resilient API Fallback Strategies Using Circuit Breaker Patterns in Next.js API Routes"
@@ -277,6 +276,10 @@
     {
       "topic": "Advanced State Management Patterns in React Server Components Without Prop Drilling",
       "publishedAt": "2026-12-28T13:44:33.001Z"
+    },
+    {
+      "topic": "Building Accessible Date Pickers in React with Internationalization and Keyboard Navigation",
+      "publishedAt": "2026-12-29T04:31:11.936Z"
     }
   ]
 }
