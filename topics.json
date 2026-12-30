@@ -1,7 +1,5 @@
 {
-  "queue": [
-    "Designing Resilient API Fallback Strategies Using Circuit Breaker Patterns in Next.js API Routes"
-  ],
+  "queue": [],
   "used": [
     {
       "topic": "Why React Server Components Change Data Fetching Forever",
@@ -286,6 +284,10 @@
     {
       "topic": "Implementing Zero-Runtime CSS-in-JS: Benchmarking Performance Across Modern Frameworks",
       "publishedAt": "2026-12-29T11:31:18.744Z"
+    },
+    {
+      "topic": "Designing Resilient API Fallback Strategies Using Circuit Breaker Patterns in Next.js API Routes",
+      "publishedAt": "2026-12-30T11:30:49.589Z"
     }
   ]
 }
