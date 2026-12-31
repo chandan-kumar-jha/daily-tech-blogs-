@@ -1,5 +1,15 @@
 {
-  "queue": [],
+  "queue": [
+    "Mastering React 19's useActionState and Form Actions for Error-Resilient Data Mutations",
+    "Optimizing Next.js App Router Performance with Partial Prerendering and React Suspense Boundaries",
+    "Designing Scalable Design Systems Using Tailwind CSS v4 CSS Variables and Custom Variants",
+    "Implementing Client-Side State Machines in React with XState for Complex Wizard Flows",
+    "Deep Dive into Web Audio API and Canvas for Building Interactive Web Synthesizers",
+    "Securing Next.js Applications with Advanced Content Security Policies and Nonce-Based Scripts",
+    "Building Resilient Infinite Scrolling Lists in React with Virtualization and Intersection Observer",
+    "Leveraging TypeScript Template Literal Types for Robust Route and API Endpoint Builders",
+    "Profiling and Fixing Long Tasks in React Applications Using the User Timing API and Flamegraphs"
+  ],
   "used": [
     {
       "topic": "Why React Server Components Change Data Fetching Forever",
@@ -288,6 +298,10 @@
     {
       "topic": "Designing Resilient API Fallback Strategies Using Circuit Breaker Patterns in Next.js API Routes",
       "publishedAt": "2026-12-30T11:30:49.589Z"
+    },
+    {
+      "topic": "Building Type-Safe GraphQL Subscriptions in Full-Stack TypeScript with Yoga and URQL",
+      "publishedAt": "2026-12-31T04:30:46.902Z"
     }
   ]
 }
