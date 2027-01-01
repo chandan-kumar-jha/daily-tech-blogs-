@@ -1,15 +1,7 @@
 name: Daily LinkedIn & GitHub Blog Publisher
 
 on:
-  schedule:
-    # Backup safety net (+22m off-peak): 10:22 AM, 2:22 PM, 5:22 PM IST
-    - cron: '52 4,8,11 * * *'
-  workflow_dispatch:
-    inputs:
-      force_run:
-        description: 'Bypass 2-hour cooldown guard'
-        type: boolean
-        default: false
+  workflow_dispatch: # Publisher job permanently disabled below
 
 permissions:
   contents: write
@@ -20,6 +12,7 @@ concurrency:
 
 jobs:
   publish:
+    if: ${{ false }} # Publishing permanently disabled
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

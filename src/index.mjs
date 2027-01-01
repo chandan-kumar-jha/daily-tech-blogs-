@@ -12,6 +12,11 @@ import { uploadImage } from './linkedin/uploadImage.mjs';
 import { publishPost } from './linkedin/publishPost.mjs';
 
 async function run() {
+  const publishingEnabled = false;
+  if (!publishingEnabled) {
+    console.log('Publishing is disabled.');
+    return;
+  }
   const config = loadConfig();
   const topicsPath = path.join(process.cwd(), 'topics.json');
   const next = await getNextTopic({
