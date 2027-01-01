@@ -1,6 +1,5 @@
 {
   "queue": [
-    "Implementing Client-Side State Machines in React with XState for Complex Wizard Flows",
     "Deep Dive into Web Audio API and Canvas for Building Interactive Web Synthesizers",
     "Securing Next.js Applications with Advanced Content Security Policies and Nonce-Based Scripts",
     "Building Resilient Infinite Scrolling Lists in React with Virtualization and Intersection Observer",
@@ -311,6 +310,10 @@
     {
       "topic": "Designing Scalable Design Systems Using Tailwind CSS v4 CSS Variables and Custom Variants",
       "publishedAt": "2027-01-01T08:30:44.027Z"
+    },
+    {
+      "topic": "Implementing Client-Side State Machines in React with XState for Complex Wizard Flows",
+      "publishedAt": "2027-01-01T11:30:41.651Z"
     }
   ]
 }
